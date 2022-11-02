@@ -460,6 +460,8 @@ std::string GetExecutablePath() {
   if (result == 0 || result == sizeof(path) - 1) return "";
   path[PATH_MAX - 1] = 0;
   return path;
+#elif defined(__Fuchsia__)
+  return "";
 #else
 #error unknown OS
 #endif
