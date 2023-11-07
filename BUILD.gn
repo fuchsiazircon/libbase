@@ -4,6 +4,9 @@
 
 config("headers") {
   include_dirs = [ "include" ]
+
+  # TODO(https://fxbug.dev/135694): delete the below and fix compiler warnings
+  cflags = [ "-Wno-vla-cxx-extension" ]
 }
 
 source_set("libbase") {
