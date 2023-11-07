@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fceef1f0_257c2c6a",
+        "filename": "BUILD.gn",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 5050
+      },
+      "writtenOn": "2023-11-07T23:25:31Z",
+      "side": 1,
+      "message": "I believe you also need `-Wno-unknown-warning-option` since we haven\u0027t rolled Clang yet.\n```suggestion\n  cflags \u003d [\n    # TODO(fxbug.dev/135166): Remove -Wno-unknown-warning-option after the next Clang roll.\n    \"-Wno-unknown-warning-option\",\n    \"-Wno-vla-cxx-extension\"\n  ]\n```",
+      "revId": "4bec2d16a7ac5ed214621ee36e20a241d1e91d24",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
