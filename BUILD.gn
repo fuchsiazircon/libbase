@@ -4,12 +4,6 @@
 
 config("headers") {
   include_dirs = [ "include" ]
-
-  cflags = [
-    # TODO(fxbug.dev/135166): Remove -Wno-unknown-warning-option after the next Clang roll.
-    "-Wno-unknown-warning-option",
-    "-Wno-vla-cxx-extension",
-  ]
 }
 
 source_set("libbase") {
