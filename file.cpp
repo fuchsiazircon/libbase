@@ -509,7 +509,7 @@ std::string GetExecutablePath() {
 #elif defined(__EMSCRIPTEN__)
   abort();
 #elif defined(__Fuchsia__)
-  return "";
+  abort();
 #else
 #error unknown OS
 #endif
