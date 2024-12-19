@@ -16,6 +16,23 @@
       "message": "A GI dry run with this change passed. I\u0027ll send the file.cpp change to upstream and if they accept it then we should be able to fully unfork this repo.",
       "revId": "eeeb5b64ba4eb4e89166a2bd0cf7e10a7ad0ac9b",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ae649e54_bd9d9ccb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 5030
+      },
+      "writtenOn": "2024-12-19T22:00:43Z",
+      "side": 1,
+      "message": "Upstream review: https://android-review.googlesource.com/c/platform/system/libbase/+/3426461. I\u0027ll wait for feedback on that and (if needed) update this CL to match so we have no textual diffs, then land.",
+      "revId": "eeeb5b64ba4eb4e89166a2bd0cf7e10a7ad0ac9b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
